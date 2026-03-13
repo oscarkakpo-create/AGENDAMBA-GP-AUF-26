@@ -499,12 +499,196 @@
       border-top: 1px solid #e5e7eb;
     }
     
-    @media (max-width: 768px) {
-      .module-list { grid-template-columns: 1fr; }
-      .toolbar { flex-direction: column; align-items: stretch; }
-      .toolbar input, .toolbar select, .toolbar button { width: 100%; }
+    /* ── RESPONSIVE TABLETTE ── */
+    @media (max-width: 900px) {
+      .module-list { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
     }
-    
+
+    /* ── RESPONSIVE MOBILE ── */
+    @media (max-width: 768px) {
+      header {
+        padding: 12px 16px;
+        position: relative;
+      }
+
+      header h1 {
+        font-size: 16px;
+        letter-spacing: 0;
+      }
+
+      header .sub {
+        font-size: 11px;
+      }
+
+      .container {
+        padding: 16px 12px;
+      }
+
+      .tabs {
+        gap: 0;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        flex-wrap: nowrap;
+        border-bottom: 2px solid #e5e7eb;
+      }
+
+      .tabs::-webkit-scrollbar { display: none; }
+
+      .tab {
+        padding: 10px 12px;
+        font-size: 12px;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .module-list {
+        grid-template-columns: 1fr;
+      }
+
+      .toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 12px;
+      }
+
+      .toolbar input[type="search"],
+      .toolbar select {
+        width: 100%;
+        min-width: unset;
+      }
+
+      .toolbar button {
+        width: 100%;
+      }
+
+      .roadmap-controls {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 12px;
+      }
+
+      .month-selector {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .month-display {
+        font-size: 17px;
+      }
+
+      .card {
+        padding: 14px;
+      }
+
+      .card h3 {
+        font-size: 14px;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .pill {
+        font-size: 10px;
+        padding: 3px 8px;
+      }
+
+      .eval-box {
+        padding: 12px;
+      }
+
+      footer {
+        padding: 16px 12px;
+        font-size: 11px;
+      }
+
+      .progress-bar {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .alert {
+        padding: 12px 14px;
+        font-size: 13px;
+      }
+
+      .webcam-controls {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .webcam-controls .btn {
+        width: 100%;
+        text-align: center;
+      }
+
+      #webcamVideo {
+        max-width: 100%;
+      }
+    }
+
+    /* ── RESPONSIVE PETIT MOBILE ── */
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 14px;
+      }
+
+      header .sub {
+        font-size: 10px;
+      }
+
+      .tab {
+        padding: 8px 10px;
+        font-size: 11px;
+      }
+
+      .month-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 15px;
+      }
+
+      .month-display {
+        font-size: 15px;
+      }
+
+      .module-code {
+        font-size: 10px;
+      }
+
+      .module-title {
+        font-size: 13px;
+      }
+
+      .module-meta {
+        font-size: 11px;
+      }
+
+      .link-btn {
+        font-size: 10px;
+        padding: 5px 8px;
+      }
+
+      .btn {
+        padding: 9px 12px;
+        font-size: 13px;
+      }
+
+      .eval-section h4 {
+        font-size: 14px;
+      }
+
+      .eval-title {
+        font-size: 13px;
+      }
+
+      .tag {
+        font-size: 11px;
+        padding: 3px 8px;
+      }
+    }
+
     @media print {
       header, .tabs, .toolbar, .btn, .roadmap-controls { display: none !important; }
       .tab-content { display: block !important; }
